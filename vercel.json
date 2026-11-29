@@ -2,9 +2,40 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    {"source":"/kakao","destination":"https://pf.kakao.com/_qVAeX","permanent":false}
+    {
+      "source": "/kakao",
+      "destination": "https://pf.kakao.com/_qVAeX",
+      "permanent": false
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/logo-bookebi-header.png",
+      "permanent": false
+    }
   ],
   "rewrites": [
-    {"source":"/:path*","destination":"https://bookmaking-ai-claude.vercel.app/:path*"}
+    {
+      "source": "/:path*",
+      "destination": "https://bookmaking-ai-claude.vercel.app/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    }
   ]
 }
