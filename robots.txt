@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://www.bookebi.kr/sitemap.xml
+Sitemap: https://www.bookebi.kr/blog/sitemap.xml
