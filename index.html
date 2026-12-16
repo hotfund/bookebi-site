@@ -131,88 +131,90 @@
 }
 </script>
 <style>
-:root{--bg:#fafaf7;--card:#fff;--ink:#1d1d1b;--sub:#55554f;--line:#e4e2da;--brand:#7a1e2e;--brand-soft:#f6ecee;--crimson:#7a1e2e;--crimson-soft:#f6ecee;--navy:#1f2a55}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header{background:var(--card);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;flex-wrap:wrap}
-.mark{font-weight:800;font-style:italic;font-size:22px;letter-spacing:-.02em;color:var(--brand)}
-.mark span{font-style:normal;font-size:15px;font-weight:700;color:var(--ink);margin-left:8px}
-.hero{padding:64px 0 48px}
-.eyebrow{font-size:13px;font-weight:800;color:var(--brand);letter-spacing:.08em;margin:0 0 12px}
-h1{font-size:clamp(30px,5.5vw,50px);line-height:1.2;letter-spacing:-.03em;margin:0 0 20px}
-.lead{font-size:clamp(16px,2.2vw,19px);max-width:38em;margin:0 0 32px;color:var(--sub)}
-.oneliner{background:var(--card);border-left:4px solid var(--brand);padding:16px 20px;border-radius:0 12px 12px 0;max-width:38em;font-size:clamp(16px,2vw,18px);font-weight:700;margin:0 0 32px;color:var(--ink)}
-section{padding:40px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(20px,3vw,26px);letter-spacing:-.02em;margin:0 0 8px}
-.h2sub{color:var(--sub);margin:0 0 24px;max-width:38em}
-.concept-fig{margin:0;padding:0}
-.concept-fig figcaption{margin-top:14px;font-size:14px;color:var(--sub);text-align:center}
-.concept-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;border:1px solid var(--line)}
-.concept-scroll svg{display:block;width:100%;min-width:720px;height:auto}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin:0}
-.cta a{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:800;font-size:16px;border:2px solid var(--brand)}
-.cta .primary{background:var(--brand);color:#fff}
-.cta .ghost{background:var(--card);color:var(--brand)}
-.slogan{display:flex;align-items:center;gap:16px;margin:0 0 32px;padding:20px 24px;background:var(--card);border-radius:16px;border:1px solid var(--line);max-width:38em}
-.slogan img{width:80px;height:80px;flex-shrink:0}
-.slogan-text{font-size:clamp(20px,3.5vw,28px);font-weight:900;color:var(--brand);line-height:1.3;letter-spacing:-.02em}
-.shots{position:relative;height:2.4em;overflow:hidden;margin:0 0 32px;max-width:38em}
-.shots span{display:block;position:absolute;left:0;width:100%;opacity:0;font-size:clamp(15px,2vw,18px);font-weight:700;color:var(--sub);line-height:2.4em;animation:shot 20s infinite}
-.shots span:nth-child(1){animation-delay:0s}
-.shots span:nth-child(2){animation-delay:4s}
-.shots span:nth-child(3){animation-delay:8s}
-.shots span:nth-child(4){animation-delay:12s}
-.shots span:nth-child(5){animation-delay:16s}
-@keyframes shot{0%{opacity:0;transform:translateY(100%)}5%{opacity:1;transform:translateY(0)}20%{opacity:1;transform:translateY(0)}25%{opacity:0;transform:translateY(-100%)}100%{opacity:0}}
-.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:8px}
-.books .card{display:block}
-.books .card:hover{border-color:var(--brand)}
-.books .more{display:inline-block;margin-top:12px;font-weight:800;font-size:15px;color:var(--brand)}
-.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card-label{font-size:12px;font-weight:800;letter-spacing:.06em;margin:0 0 6px}
-.card h3{font-size:18px;margin:4px 0 8px}
-.card p{margin:0;color:var(--sub);font-size:15px}
-.contact-box{background:var(--navy);color:#fff;border-radius:16px;padding:32px 24px}
-.faq dt{font-weight:800;font-size:16px;margin-top:18px}
-.faq dd{margin:6px 0 0;color:var(--sub);font-size:15px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-.contact-box h2{margin:0 0 10px}
-.contact-box p{margin:0 0 20px;color:#c9cfe6;max-width:36em}
-.contact-box a{display:inline-block;padding:11px 20px;border-radius:10px;background:#fff;color:var(--navy);font-weight:800;font-size:15px}
-footer{border-top:1px solid var(--line);padding:28px 0 48px;font-size:14px;color:var(--sub)}
-footer p{margin:0 0 8px}
-footer nav{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 14px}
-footer nav a{color:var(--sub)}
-footer nav a:hover{color:var(--brand)}
-.bk-head{background:#300a13;color:#fff}.bk-head .mark,.bk-head nav a{color:#fff!important}.bk-hero{background:radial-gradient(ellipse at 80% 40%,#79233a,transparent 55%),linear-gradient(125deg,#3d0814,#1a1014);color:white}.bk-hero .lead{color:#f1e3e5}.bk-eyebrow{letter-spacing:.14em;font-size:13px;color:#e9bcc4;font-weight:700}.bk-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.bk-primary,.bk-secondary{display:inline-block;padding:12px 20px;font-weight:700;text-decoration:none;border:1px solid white;border-radius:4px}.bk-primary{background:#fff;color:#681b2b}.bk-secondary{color:#fff}.bk-overview .card a{color:#7a1e2e;font-weight:700}.bk-head nav{display:flex;flex-wrap:wrap;gap:16px}@media(max-width:760px){.bk-head nav{gap:10px;font-size:14px}}
-.bk-head .mark span{color:#fff}.bk-hero-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}.bk-hero-flow a{display:block;padding:24px;border:1px solid #d9b0ba;border-radius:12px;color:#fff;text-decoration:none;background:#4d1524}.bk-hero-flow strong{display:block;font-size:22px;margin-bottom:10px}.bk-hero-flow p{margin:0;color:#f1e3e5}.bk-hero-flow a:hover,.bk-hero-flow a:focus-visible{background:#681b2b;outline:2px solid #fff}@media(max-width:640px){.bk-hero-flow{grid-template-columns:1fr}}
-
-.bk-beta{background:#fff4d6;border-bottom:2px solid #e0a040;color:#5a3d00}.bk-beta .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;line-height:1.5;font-size:15px}.bk-beta b{background:#e0a040;color:#fff;border-radius:6px;padding:2px 10px;font-size:14px}.beta-badge{display:inline-block;margin-left:6px;background:#e0a040;color:#fff!important;font-size:11px;font-weight:800;border-radius:4px;padding:1px 6px;vertical-align:middle;font-style:normal}
-#pricing{scroll-margin-top:12px}.pr-box{background:#eef7f1;border:2px solid #1f7a4d;border-radius:14px;padding:20px}.pr-box ol{margin:0 0 6px;padding-left:22px;line-height:1.8;font-size:16px}.pr-box h3{font-size:18px;margin:16px 0 6px}.pr-note{font-size:13px;color:#666;font-weight:400}.pr-scroll{overflow:auto;max-height:65vh;-webkit-overflow-scrolling:touch;border:1px solid #cfd8d2;border-radius:8px;background:#fff}.pr-scroll table{width:100%;border-collapse:collapse;background:#fff}.pr-scroll th{text-align:left;padding:8px 10px;border-bottom:2px solid #1f7a4d;font-size:14px;position:sticky;top:0;background:#fff;z-index:1}.pr-scroll td{padding:7px 10px;border-bottom:1px solid #e3e3dc;font-size:14px}.pr-scroll td.stage{font-weight:700;background:#fff;vertical-align:top;border-right:1px solid #e3e3dc}.pr-scroll td.fee{font-weight:700}.pr-scroll tr.free{background:#f3faf5}.pr-scroll tr.free td.fee{color:#1f7a4d}.pr-scroll tr.book{background:#fff8e8}.pr-foot{color:#555;font-size:13px;margin-top:8px;line-height:1.6}.pr-foot a{text-decoration:underline}
-.bk-head nav{align-items:center}.bk-head nav a.bk-signup-nav{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 12px;border-radius:6px;background:#fff;color:var(--brand)!important;font-weight:800;text-decoration:none;box-sizing:border-box}
-.bk-join-reason{margin:18px 0 0;color:#f1e3e5;max-width:700px;line-height:1.65;font-size:16px;word-break:keep-all}.bk-join-actions{margin-top:14px}.bk-join-actions a{min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center}.bk-utility-actions{margin-top:12px}.bk-utility-actions a{padding:9px 14px;font-size:14px}#free-points .bk-secondary{background:var(--brand);color:#fff;border-color:var(--brand)}
-@media(max-width:480px){.bk-join-actions{gap:8px}.bk-join-actions a{flex:1 1 140px;text-align:center;padding:11px 12px}.bk-utility-actions{gap:8px}}
+:root{--bg:#fafaf7;--card:#fff;--ink:#262321;--sub:#635d58;--line:#e6e1da;--brand:#7a1e2e;--brand-soft:#f5f3ee}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:3px solid #7a1e2e;outline-offset:4px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.mark{display:inline-flex;align-items:center;gap:8px;font-size:22px;font-weight:800;color:var(--brand);white-space:nowrap}
+.mark img{width:38px;height:38px;border-radius:50%}.beta-badge{font-style:normal;font-size:11px;font-weight:700;color:#68594c;background:var(--brand-soft);padding:2px 6px;border-radius:4px}
+.bk-head nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap;font-size:15px;font-weight:600}
+.bk-head nav a:hover,.bk-head nav a:focus-visible{color:var(--brand)}.bk-head nav a.bk-login-nav{color:var(--brand);border:1px solid #d8c4c7;border-radius:8px;padding:6px 13px}
+section{padding:42px 0;border-top:1px solid var(--line)}
+h1,h2,h3{line-height:1.3;letter-spacing:-.035em}
+h1{font-size:clamp(32px,5vw,50px);margin:0 0 18px;color:var(--brand)}
+h2{font-size:clamp(21px,3vw,26px);margin:0 0 10px}
+h3{font-size:18px;margin:0 0 8px}
+p{margin:0 0 10px}
+.bk-hero{padding:54px 0 42px;background:var(--brand-soft);text-align:center;border:0}
+.lead{font-size:clamp(16px,2.2vw,18px);max-width:610px;margin:0 auto 24px;color:var(--sub)}
+.bk-actions{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.bk-primary,.bk-secondary{display:inline-flex;min-height:48px;align-items:center;justify-content:center;padding:12px 24px;border-radius:9px;font-weight:750;border:1px solid var(--brand);text-align:center}
+.bk-primary{background:var(--brand);color:#fff}.bk-secondary{background:#fff;color:var(--brand)}
+.bk-primary:hover{background:#641624}.bk-secondary:hover{background:#f8edef}
+.hero-note{font-size:13px;color:#72665c;margin:14px auto 0;max-width:640px}
+#free-points{padding:22px 0;background:#fff}.perks{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap}
+.perks h2{font-size:18px;color:var(--brand);margin:0 0 4px}.perks p{margin:0;font-size:14px}
+.perk-links{display:flex;gap:16px;flex-wrap:wrap}.perk-links a{color:var(--brand);text-decoration:underline;font-size:14px;font-weight:700}
+.perks .perk-note{width:100%;font-size:12px;color:var(--sub)}
+#pricing{padding:28px 0;scroll-margin-top:14px}.pr-box{padding:22px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.pricing-intro{font-size:15px;color:var(--sub);margin-bottom:14px}
+details summary{cursor:pointer;font-weight:700;color:var(--brand);line-height:1.55}
+.pricing-details{border-top:1px solid var(--line);padding-top:14px}.pr-note{font-size:13px;color:var(--sub);margin:12px 0 8px}
+.pr-scroll{overflow:auto;max-height:65vh;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:8px;background:#fff}
+.pr-scroll table{min-width:540px;width:100%;border-collapse:collapse;background:#fff}.pr-scroll th{text-align:left;padding:8px 10px;border-bottom:2px solid var(--brand);font-size:14px;position:sticky;top:0;background:#fff;z-index:1}
+.pr-scroll td{padding:7px 10px;border-bottom:1px solid #e3e3dc;font-size:14px}
+.pr-scroll td.stage{font-weight:700;background:#fff;vertical-align:top;border-right:1px solid #e3e3dc}.pr-scroll td.fee{font-weight:700}
+.pr-scroll tr.free{background:#f3faf5}.pr-scroll tr.book{background:#fff8e8}.pr-foot{color:var(--sub);font-size:13px;margin:10px 0 0;line-height:1.6}.pr-foot a{text-decoration:underline}
+.h2sub{color:var(--sub);margin:0 0 20px}.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:14px;margin-top:18px}
+.card{min-width:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}.card p{margin:0;color:var(--sub);font-size:15px}
+.card-label{font-size:12px;font-weight:700;color:var(--brand);margin:0 0 8px}.card h3{margin:4px 0 10px}
+.service-grid a{display:block;margin-top:12px;color:var(--brand);font-size:14px;font-weight:700;text-decoration:underline}
+.concept-details{margin-top:18px;padding:14px 0;border-top:1px solid var(--line)}
+.concept-fig{margin:14px 0 0;padding:0}.concept-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px;border:1px solid var(--line)}.concept-scroll svg{display:block;width:100%;min-width:720px;height:auto}
+.concept-fig figcaption{margin-top:10px;font-size:13px;color:var(--sub)}
+.faq{margin-top:14px;border-top:1px solid var(--line)}.faq details{border-bottom:1px solid var(--line);padding:13px 0}.faq summary{color:var(--ink);font-size:16px}.faq details p{margin:10px 0 0;color:var(--sub);font-size:15px}
+#bookebi-blog .card h3 a{color:var(--brand)}#bookebi-blog .card h3 a:hover{text-decoration:underline}
+.contact-box{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:0 0 16px}
+.contact-box h2{margin:0 0 4px}.contact-box p{margin:0;color:var(--sub)}.contact-box a{color:var(--brand);font-weight:700;text-decoration:underline}
+#contact{padding:28px 0 0;border-top:0}
+footer{padding:24px 0 38px;color:var(--sub);font-size:13px}
+footer nav{display:flex;gap:10px 16px;flex-wrap:wrap;margin:0 0 14px}footer nav a{text-decoration:underline}footer p{margin:0 0 8px}
+@media(max-width:640px){.wrap{padding-left:18px;padding-right:18px}header .wrap{gap:10px}header nav,.bk-head nav{gap:9px 14px;font-size:14px}.mark{font-size:20px}.mark img{width:32px;height:32px}.bk-hero{padding:38px 0 30px}.lead{margin-bottom:20px}.bk-actions{gap:8px}.bk-primary,.bk-secondary{flex:1 1 140px;padding:10px 14px;font-size:15px}.hero-note{font-size:12px}section{padding:30px 0}.perks{gap:10px}.pr-box{padding:16px}.three{grid-template-columns:1fr}.card{padding:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="bk-head"><div class="wrap"><a class="mark" href="/"><img src="/logo-bookebi-header.png" alt="북깨비 로고" style="height:40px;width:40px;vertical-align:middle;margin-right:8px;border-radius:50%">BOOKEBI<span>북깨비</span><em class="beta-badge">베타</em></a><nav aria-label="주요 링크"><a class="bk-signup-nav" href="/login?signup=1">무료 회원가입</a><a href="/blog">블로그</a><a href="/author">저자를 위한 북깨비</a><a href="/publishing">웹북 출판·계약서</a><a href="#pricing">요금표</a><a href="/author">웹북 보기</a><a href="/projects">내 책 작업실</a><a href="https://bookebi.kr/kakao">카카오 상담</a></nav></div></header>
-<div class="bk-beta" role="note"><div class="wrap"><b>베타 버전</b><span>북깨비는 지금 베타(시범 운영) 중입니다. 사용 중 불편한 점은 알려 주세요. 요금은 아직 청구하지 않습니다.</span></div></div>
-<main><section class="hero bk-hero" style="border-top:0"><div class="wrap"><p class="bk-eyebrow">BOOKEBI · 북깨비</p><h1>지식은 웹북으로,<br>독자는 고객으로.</h1><p class="lead">북깨비는 전문가와 중소기업의 지식을 책으로 만들고 출판·유통하여, 독자가 저자의 전문성과 서비스를 만나 고객이 되도록 돕는 출판 플랫폼입니다.</p><p class="bk-join-reason"><strong>가입하면</strong> AI로 책을 만들고, 원고를 계정에 비공개로 저장해 다른 기기에서 이어 쓰며, 웹북 발행을 준비할 수 있습니다.</p><div class="bk-actions bk-join-actions" aria-label="가입과 체험"><a class="bk-primary" href="/login?signup=1">무료 회원가입</a><a class="bk-secondary" href="/ez">가입 없이 EZ 체험</a><a class="bk-secondary" href="/login">기존 회원 로그인</a></div><div class="bk-actions bk-utility-actions"><a class="bk-secondary" href="/author">내 책 만들기</a><a class="bk-secondary" href="/author">웹북 살펴보기</a><a class="bk-secondary" href="https://bookebi.kr/kakao">카카오톡 상담</a></div><p role="note" class="lead" style="font-size:14px;line-height:1.55;margin-top:12px">EZ 사용 중에는 새로고침 전에 원고를 복사해 두거나 비공개로 저장하세요. 아직 저장하지 않은 입력은 사라질 수 있습니다.</p></div><div class="wrap"><div class="bk-hero-flow" aria-label="북깨비 서비스"><a href="/author"><strong>AI와 책 만들기</strong><p>목적과 독자를 정하고 자료·목차·원고를 한곳에서 만드세요.</p></a><a href="/publishing"><strong>웹북으로 출판하기</strong><p>출판 방법을 비교하고, 웹북으로 독자와 고객을 만나세요.</p></a><a href="/kakao"><strong>출판 상담하기</strong><p>공개 범위와 출판·유통 절차를 북깨비에 문의하세요.</p></a></div></div></section>
-<section id="free-points" aria-labelledby="free-points-title" style="padding:28px 0;background:#fff8df"><div class="wrap"><div style="border:2px solid #7a1e2e;border-radius:16px;padding:24px"><h2 id="free-points-title" style="margin:0 0 12px">북깨비 무료 포인트, 총 6,000P 받으세요!</h2><p style="line-height:1.8;margin:0 0 12px">카카오톡 채널을 추가하시면 <strong>SEO·AEO·GEO 정보와 북깨비 3,000P</strong>를 드립니다.<br>북깨비에 신규 가입하시면 <strong>3,000P를 추가로</strong> 드립니다.</p><p style="font-weight:700">채널 추가 3,000P + 신규 가입 3,000P = 총 6,000P</p><div class="bk-actions"><a class="bk-primary" href="https://pf.kakao.com/_xfUjfX" target="_blank" rel="noopener noreferrer">카카오톡 채널 추가 · 3,000P</a><a class="bk-secondary" href="/login?signup=1">북깨비 신규 가입 · 3,000P</a></div><p style="font-size:14px;line-height:1.6;margin:12px 0 0">무료로 드리는 포인트는 유료 충전 상품과 별개입니다.</p></div></div></section>
-<section id="pricing" aria-label="무료 발행과 서비스 요금표"><div class="wrap"><div class="pr-box"><h2 style="margin:0 0 8px;font-size:24px">무료로 발행이 가능합니다.</h2><ol><li><b>완성된 PDF 파일이 있으면 무료로 발행</b>할 수 있습니다.</li><li><b>결제와 책봇은 준비 중입니다.</b> 베타 기간에는 요금을 청구하지 않습니다.</li></ol><p style="margin:8px 0;color:#333;line-height:1.6">아래 금액은 정식 운영 시 적용할 예상 요금입니다. 결제 기능이 열리기 전에는 충전권을 구입할 필요가 없습니다. 월정액은 없습니다.</p><h3>서비스 요금표 <span class="pr-note">(표 안에서 위아래로 넘겨 보세요)</span></h3><div class="pr-scroll"><table><thead><tr><th>단계</th><th>기능</th><th>예상 요금(1회 기준)</th></tr></thead><tbody><tr class="free"><td rowspan="3" class="stage">시작</td><td>완성된 PDF 발행(웹북·서가 공개)</td><td class="fee">무료</td></tr><tr class="free"><td>저자 정보·권리 확인·공개 범위 선택</td><td class="fee">무료</td></tr><tr class="free"><td>최종 완성본 PDF·EPUB 내려받기</td><td class="fee">무료</td></tr><tr class="free"><td rowspan="3" class="stage">1 기획</td><td>직접 쓰기·저장</td><td class="fee">무료</td></tr><tr><td>AI 추천 만들기 1회(질문 하나의 답 후보 여러 개)</td><td class="fee">약 50원</td></tr><tr><td>기획서 만들기 1회</td><td class="fee">약 200원</td></tr><tr class="free"><td rowspan="12" class="stage">2 자료·목차</td><td>자료·사진 올리기</td><td class="fee">무료</td></tr><tr><td>자료 1건 점검(연도·출처·믿을 만한지 확인)</td><td class="fee">약 20원</td></tr><tr><td>경쟁 도서 웹검색 1회</td><td class="fee">약 460원</td></tr><tr><td>경쟁 도서 비교 1회</td><td class="fee">약 220원</td></tr><tr><td>목차 만들기 1회</td><td class="fee">약 220원</td></tr><tr><td>목차 검토 1회(문제점 짚기)</td><td class="fee">약 220원</td></tr><tr><td>검토 결과를 반영해 목차 고치기 1회</td><td class="fee">약 220원</td></tr><tr><td>목차 제목 문체 정리 1회(질문형으로 바꿔 보기)</td><td class="fee">약 220원</td></tr><tr><td>목차에 대해 AI에게 질문 1회(답만 하고 목차는 안 바뀜)</td><td class="fee">약 50원</td></tr><tr><td>자료를 부·장·절별로 정리 — 절에 나눠 담기 1회</td><td class="fee">약 160원</td></tr><tr><td>자료를 부·장·절별로 정리 — 장별 마인드맵 1장(절마다 자료 요약·준비도·빈 곳)</td><td class="fee">약 320원</td></tr><tr class="free"><td>만들어 둔 마인드맵 보기·저장</td><td class="fee">무료</td></tr><tr><td rowspan="1" class="stage">3 집필</td><td>본문 집필 1절</td><td class="fee">약 130원</td></tr><tr class="free"><td rowspan="2" class="stage">4 구조편집</td><td>저자 직접 수정</td><td class="fee">무료</td></tr><tr><td>구조편집 제안 1회(원고 전체)</td><td class="fee">약 230원</td></tr><tr class="free"><td rowspan="2" class="stage">5 이미지</td><td>사진 올리기·배치, 표지 그림 올리기(JPG·PNG)</td><td class="fee">무료</td></tr><tr><td>표지 그림 AI로 만들기(시안 1장)</td><td class="fee">준비 중 (예정가 약 300원)</td></tr><tr><td rowspan="3" class="stage">6 윤문·교열·교정</td><td>윤문 1절</td><td class="fee">약 120원</td></tr><tr><td>교열 1절</td><td class="fee">약 120원</td></tr><tr><td>교정 1절</td><td class="fee">약 120원</td></tr><tr class="free"><td rowspan="2" class="stage">7 교정표</td><td>교정표 확인·승인·내보내기</td><td class="fee">무료</td></tr><tr><td>교정표 만들기 1절</td><td class="fee">약 80원</td></tr><tr class="free"><td rowspan="5" class="stage">8 웹북 출판</td><td>웹북 만들기·열람·링크 공유</td><td class="fee">무료</td></tr><tr><td>웹 주소 후보 추천 1회</td><td class="fee">약 20원</td></tr><tr><td>번역 1쪽(언어 1개)</td><td class="fee">약 45원</td></tr><tr class="free"><td>ISBN 받기·입력(출판계약 체결 후)</td><td class="fee">무료</td></tr><tr><td>책 마케팅·AI 브랜딩</td><td class="fee">서비스 준비 중</td></tr><tr class="free"><td rowspan="2" class="stage">어디서나</td><td>단계 이동</td><td class="fee">무료</td></tr><tr><td>책봇 대화</td><td class="fee">준비 중</td></tr><tr class="book"><td rowspan="5" class="stage">책 한 권 전체</td><td>20쪽 안팎을 AI로 만들 때 (집필·윤문·교열·교정·교정표 포함)</td><td class="fee">약 8,000 ~ 16,000원</td></tr><tr class="book"><td>50쪽 안팎</td><td class="fee">약 15,000 ~ 34,000원</td></tr><tr class="book"><td>100쪽 안팎</td><td class="fee">약 25,000 ~ 64,000원</td></tr><tr class="book"><td>200쪽 안팎</td><td class="fee">약 47,000 ~ 125,000원</td></tr><tr class="book"><td>300쪽 안팎</td><td class="fee">약 70,000 ~ 187,000원</td></tr></tbody></table></div><div class="pr-foot">금액은 부가세 포함 예상 차감액이며, 다시 만드는 횟수와 자료 양에 따라 달라집니다. 책 한 권 전체 금액에는 번역이 들어 있지 않습니다. 실제로는 발생한 만큼만 차감하고, 실행 전에 알려 드린 최대 금액을 넘기지 않습니다. 현재 베타 서비스라 청구하지 않습니다.<br>* 환불: <a href="/terms">이용약관</a>에 따름 · <a href="/topup">포인트 충전 상품·이용조건 보기(충전은 개통 전)</a></div></div></div></section>
-<section class="bk-overview"><div class="wrap"><h2>책을 만들고, 독자와 만나세요</h2><div class="three"><div class="card"><h3>AI와 함께 책 만들기</h3><p>기존 책 만들기 작업실과 AI 챗봇으로 기획과 집필을 이어갑니다.</p><a href="/projects">책 작업실</a></div><div class="card"><h3>웹북으로 출판하기</h3><p>저자의 지식과 전문성을 웹북과 저자 페이지로 소개합니다.</p><a href="/publishing">출판·마케팅 서비스 보기</a><p>책을 쓴 뒤 만들 저자 홈페이지를 예시 이력서로 체험해 보세요. 개인 페이지 발행은 준비 중입니다.</p><a href="https://bookebi-song-author-preview.maigini.chatgpt.site">저자 홈페이지 체험</a><p>무료 기본 AI 브랜딩 안내 · 구축 중</p></div><div class="card"><h3>책과 저자 만나기</h3><p>웹북을 읽고 저자의 이야기와 전문성을 살펴보세요.</p><a href="/author">웹북 보기</a></div></div></div></section>
-
-<section id="for-whom"><div class="wrap"><h2>이런 분의 지식을 책으로 만듭니다</h2><p class="h2sub">전문가의 경험과 기업의 이야기를 독자가 읽고 이해할 수 있는 콘텐츠로 정리합니다.</p><div class="three"><div class="card"><h3>전문직과 자격 보유자</h3><p>변호사, 회계사, 세무사, 노무사, 공인중개사 등 전문 분야의 지식과 경험</p></div><div class="card"><h3>교수와 강사</h3><p>강의 자료, 연구와 현장 경험을 독자가 찾아볼 수 있는 책으로 구성</p></div><div class="card"><h3>기업과 사업자</h3><p>기업의 서비스, 전문성, 고객 사례와 축적된 노하우를 소개</p></div></div></div></section>
-<section id="journey"><div class="wrap"><h2>책이 독자를 만나는 과정</h2><div class="three"><div class="card"><h3>1. 기획과 집필</h3><p>책의 주제와 독자를 정하고, 책 만들기 작업실에서 AI와 함께 내용을 정리합니다.</p></div><div class="card"><h3>2. 편집과 출판</h3><p>저자가 내용을 검토하고 출판 방식과 공개 범위를 정합니다. 출판 관련 절차는 상담에서 안내합니다.</p></div><div class="card"><h3>3. 독자와 연결</h3><p>독자가 웹북과 저자 정보를 살펴보고 전문성과 서비스에 다가갈 수 있습니다.</p></div></div></div></section>
-<section id="how">
-<div class="wrap">
-<h2>북깨비는 AI 친화적으로 책을 만들고, 독자가 당신의 고객이 됩니다.</h2>
-<p class="h2sub">저자에서 AI를 거쳐 독자에게, 그리고 다시 저자에게 돌아오는 흐름입니다.</p>
-<figure class="concept-fig">
+<header class="bk-head"><div class="wrap"><a class="mark" href="/"><img src="/logo-bookebi-header.png" alt="" width="40" height="40">북깨비<em class="beta-badge">베타</em></a><nav aria-label="주요 링크"><a href="/author">책 만들기</a><a href="/projects">내 책</a><a href="#pricing">요금표</a><a href="/login" class="bk-login-nav">로그인</a></nav></div></header>
+<main>
+<section class="hero bk-hero" aria-labelledby="home-title"><div class="wrap">
+<h1 id="home-title">지식은 웹북으로,<br>독자는 고객으로.</h1>
+<p class="lead">회원가입하면 AI로 책을 만들고, 원고를 비공개로 저장해 어디서나 이어 쓰며, 웹북 발행까지 준비할 수 있습니다.</p>
+<div class="bk-actions bk-join-actions" aria-label="책 만들기 시작"><a class="bk-primary" href="/login?signup=1">무료 회원가입</a><a class="bk-secondary" href="/ez">가입 없이 EZ 체험</a></div>
+<p class="hero-note">EZ 체험 원고는 새로고침 전에 복사하거나 비공개로 저장하세요.</p>
+</div></section>
+<section id="free-points" aria-labelledby="free-points-title"><div class="wrap"><div class="perks">
+<div><h2 id="free-points-title">무료 포인트 6,000P 혜택</h2><p>카카오톡 채널 추가 3,000P + 신규 회원가입 3,000P</p></div>
+<div class="perk-links"><a href="https://pf.kakao.com/_xfUjfX" target="_blank" rel="noopener noreferrer">채널 추가 →</a><a href="/login?signup=1">신규 가입 →</a></div>
+<p class="perk-note">채널을 추가하면 SEO·AEO·GEO 정보도 받아보실 수 있습니다. 무료 포인트는 유료 충전 상품과 별개입니다.</p>
+</div></div></section>
+<section id="pricing" aria-label="무료 발행과 서비스 요금표"><div class="wrap"><div class="pr-box">
+<h2>완성된 PDF는 무료로 발행할 수 있습니다.</h2>
+<p class="pricing-intro">베타 기간에는 요금을 청구하지 않습니다. 결제와 책봇은 준비 중이며, 월정액은 없습니다.</p>
+<details class="pricing-details"><summary>서비스 요금표 · 정식 운영 예상 요금</summary>
+<p class="pr-note">결제 기능이 열리기 전에는 충전권을 구입할 필요가 없습니다. 표 안에서 위아래로 넘겨 보세요.</p><div class="pr-scroll"><table><thead><tr><th>단계</th><th>기능</th><th>예상 요금(1회 기준)</th></tr></thead><tbody><tr class="free"><td rowspan="3" class="stage">시작</td><td>완성된 PDF 발행(웹북·서가 공개)</td><td class="fee">무료</td></tr><tr class="free"><td>저자 정보·권리 확인·공개 범위 선택</td><td class="fee">무료</td></tr><tr class="free"><td>최종 완성본 PDF·EPUB 내려받기</td><td class="fee">무료</td></tr><tr class="free"><td rowspan="3" class="stage">1 기획</td><td>직접 쓰기·저장</td><td class="fee">무료</td></tr><tr><td>AI 추천 만들기 1회(질문 하나의 답 후보 여러 개)</td><td class="fee">약 50원</td></tr><tr><td>기획서 만들기 1회</td><td class="fee">약 200원</td></tr><tr class="free"><td rowspan="12" class="stage">2 자료·목차</td><td>자료·사진 올리기</td><td class="fee">무료</td></tr><tr><td>자료 1건 점검(연도·출처·믿을 만한지 확인)</td><td class="fee">약 20원</td></tr><tr><td>경쟁 도서 웹검색 1회</td><td class="fee">약 460원</td></tr><tr><td>경쟁 도서 비교 1회</td><td class="fee">약 220원</td></tr><tr><td>목차 만들기 1회</td><td class="fee">약 220원</td></tr><tr><td>목차 검토 1회(문제점 짚기)</td><td class="fee">약 220원</td></tr><tr><td>검토 결과를 반영해 목차 고치기 1회</td><td class="fee">약 220원</td></tr><tr><td>목차 제목 문체 정리 1회(질문형으로 바꿔 보기)</td><td class="fee">약 220원</td></tr><tr><td>목차에 대해 AI에게 질문 1회(답만 하고 목차는 안 바뀜)</td><td class="fee">약 50원</td></tr><tr><td>자료를 부·장·절별로 정리 — 절에 나눠 담기 1회</td><td class="fee">약 160원</td></tr><tr><td>자료를 부·장·절별로 정리 — 장별 마인드맵 1장(절마다 자료 요약·준비도·빈 곳)</td><td class="fee">약 320원</td></tr><tr class="free"><td>만들어 둔 마인드맵 보기·저장</td><td class="fee">무료</td></tr><tr><td rowspan="1" class="stage">3 집필</td><td>본문 집필 1절</td><td class="fee">약 130원</td></tr><tr class="free"><td rowspan="2" class="stage">4 구조편집</td><td>저자 직접 수정</td><td class="fee">무료</td></tr><tr><td>구조편집 제안 1회(원고 전체)</td><td class="fee">약 230원</td></tr><tr class="free"><td rowspan="2" class="stage">5 이미지</td><td>사진 올리기·배치, 표지 그림 올리기(JPG·PNG)</td><td class="fee">무료</td></tr><tr><td>표지 그림 AI로 만들기(시안 1장)</td><td class="fee">준비 중 (예정가 약 300원)</td></tr><tr><td rowspan="3" class="stage">6 윤문·교열·교정</td><td>윤문 1절</td><td class="fee">약 120원</td></tr><tr><td>교열 1절</td><td class="fee">약 120원</td></tr><tr><td>교정 1절</td><td class="fee">약 120원</td></tr><tr class="free"><td rowspan="2" class="stage">7 교정표</td><td>교정표 확인·승인·내보내기</td><td class="fee">무료</td></tr><tr><td>교정표 만들기 1절</td><td class="fee">약 80원</td></tr><tr class="free"><td rowspan="5" class="stage">8 웹북 출판</td><td>웹북 만들기·열람·링크 공유</td><td class="fee">무료</td></tr><tr><td>웹 주소 후보 추천 1회</td><td class="fee">약 20원</td></tr><tr><td>번역 1쪽(언어 1개)</td><td class="fee">약 45원</td></tr><tr class="free"><td>ISBN 받기·입력(출판계약 체결 후)</td><td class="fee">무료</td></tr><tr><td>책 마케팅·AI 브랜딩</td><td class="fee">서비스 준비 중</td></tr><tr class="free"><td rowspan="2" class="stage">어디서나</td><td>단계 이동</td><td class="fee">무료</td></tr><tr><td>책봇 대화</td><td class="fee">준비 중</td></tr><tr class="book"><td rowspan="5" class="stage">책 한 권 전체</td><td>20쪽 안팎을 AI로 만들 때 (집필·윤문·교열·교정·교정표 포함)</td><td class="fee">약 8,000 ~ 16,000원</td></tr><tr class="book"><td>50쪽 안팎</td><td class="fee">약 15,000 ~ 34,000원</td></tr><tr class="book"><td>100쪽 안팎</td><td class="fee">약 25,000 ~ 64,000원</td></tr><tr class="book"><td>200쪽 안팎</td><td class="fee">약 47,000 ~ 125,000원</td></tr><tr class="book"><td>300쪽 안팎</td><td class="fee">약 70,000 ~ 187,000원</td></tr></tbody></table></div><div class="pr-foot">금액은 부가세 포함 예상 차감액이며, 다시 만드는 횟수와 자료 양에 따라 달라집니다. 책 한 권 전체 금액에는 번역이 들어 있지 않습니다. 실제로는 발생한 만큼만 차감하고, 실행 전에 알려 드린 최대 금액을 넘기지 않습니다. 현재 베타 서비스라 청구하지 않습니다.<br>* 환불: <a href="/terms">이용약관</a>에 따름 · <a href="/topup">포인트 충전 상품·이용조건 보기(충전은 개통 전)</a></div>
+</details></div></div></section>
+<section id="what" class="bk-overview"><div class="wrap">
+<h2>책에서 웹북, 저자 브랜딩까지</h2>
+<p id="for-whom" class="h2sub">전문직·교수·강사·기업의 지식과 경험을 독자에게 전합니다.</p>
+<div id="journey" class="three service-grid">
+<article class="card"><h3>AI 책 만들기</h3><p>기획·자료·목차·집필부터 편집·교정까지.</p><a href="/author">저자 서비스 안내 →</a><a href="/projects">내 책 작업실 →</a></article>
+<article class="card"><h3>웹북 출판</h3><p>권리와 공개 범위를 확인하고 웹에서 읽는 책을 준비합니다.</p><a href="/publishing">출판 절차·계약서 →</a></article>
+<article class="card"><h3>저자 홈페이지</h3><p>독자가 저자의 전문성을 만나는 페이지. 개인 페이지 발행과 무료 기본 AI 브랜딩 안내는 준비 중입니다.</p><a href="https://bookebi-song-author-preview.maigini.chatgpt.site">예시 홈페이지 체험 →</a></article>
+</div>
+<details id="how" class="concept-details"><summary>책·AI·독자가 연결되는 구조 보기</summary><figure class="concept-fig">
 <div class="concept-scroll">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1075" width="1440" height="1075" font-family="system-ui, -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
 <defs>
@@ -341,66 +343,27 @@ footer nav a:hover{color:var(--brand)}
 </svg>
 </div>
 <figcaption>저자(흰) → AI(적) → 독자(남색) · 독자가 당신의 고객이 되고, 그 이야기가 다음 책이 됩니다</figcaption>
-</figure>
-</div>
-</section>
-<section id="what">
-<div class="wrap">
-<h2>북깨비가 하는 세 가지</h2>
-<p class="h2sub">책을 만드는 것부터 고객과 만나는 것까지 하나의 흐름입니다.</p>
-<div class="three">
-<div class="card" style="border-top:4px solid var(--brand)">
-<p class="card-label" style="color:var(--brand)">웹북 · 본문</p>
-<h3>책을 펴낸다</h3>
-<p>당신의 지식을 웹북으로 엽니다. 파일이 아니라 주소입니다. AI가 읽고 인용합니다.</p>
-</div>
-<div class="card" style="border-top:4px solid var(--crimson)">
-<p class="card-label" style="color:var(--crimson)">저자 페이지</p>
-<h3>당신을 밝힌다</h3>
-<p>누가 썼는지, 무엇을 하는 사람인지 AI와 독자가 같은 자리에서 봅니다.</p>
-</div>
-<div class="card" style="border-top:4px solid var(--navy)">
-<p class="card-label" style="color:var(--navy)">강의 · 컨설팅</p>
-<h3>퍼뜨리고 만난다</h3>
-<p>링크 하나로 어디든 퍼지고, 책으로 안 사람이 강의와 상담으로 옵니다.</p>
-</div>
-</div>
-</div>
-</section>
+</figure></details>
+</div></section>
 <section id="faq">
 <div class="wrap">
 <h2>자주 묻는 질문</h2>
-<dl class="faq">
-<dt>북깨비는 무엇입니까?</dt>
-<dd>북깨비는 전문가와 중소기업의 지식을 책으로 만들고 출판·유통하여, 독자가 저자의 전문성과 서비스를 만나 고객이 되도록 돕는 출판 플랫폼입니다. 인큐텍 주식회사가 운영합니다.</dd>
-<dt>웹북은 일반 전자책과 무엇이 다릅니까?</dt>
-<dd>북깨비의 웹북은 웹 주소로 읽는 책입니다. 저자와 독자가 웹에서 책과 전문성을 만날 수 있습니다.</dd>
-<dt>누가 북깨비로 책을 냅니까?</dt>
-<dd>자신의 지식과 경험을 알리고 싶은 전문직, 사업자, 기업이 저자가 됩니다.</dd>
-<dt>책을 내면 어떻게 고객과 이어집니까?</dt>
-<dd>공개된 웹북과 저자 페이지가 검색과 AI 답변에서 발견될 기회를 넓히고, 독자가 저자의 전문성과 서비스를 살펴볼 수 있도록 연결합니다.</dd>
-<dt>북깨비가 하는 일은 무엇입니까?</dt>
-<dd>세 가지입니다. 지식을 웹북으로 펴내고, 저자 페이지로 누가 썼는지 밝히고, 링크로 퍼뜨려 강의와 컨설팅으로 잇습니다.</dd>
-<dt>문의는 어떻게 합니까?</dt>
-<dd>북깨비 카카오톡 채널로 문의해 주십시오. 절차와 비용을 안내합니다.</dd>
-</dl>
+<div class="faq"><details><summary>북깨비는 무엇입니까?</summary><p>북깨비는 전문가와 중소기업의 지식을 책으로 만들고 출판·유통하여, 독자가 저자의 전문성과 서비스를 만나 고객이 되도록 돕는 출판 플랫폼입니다. 인큐텍 주식회사가 운영합니다.</p></details>
+<details><summary>웹북은 일반 전자책과 무엇이 다릅니까?</summary><p>북깨비의 웹북은 웹 주소로 읽는 책입니다. 저자와 독자가 웹에서 책과 전문성을 만날 수 있습니다.</p></details>
+<details><summary>누가 북깨비로 책을 냅니까?</summary><p>자신의 지식과 경험을 알리고 싶은 전문직, 사업자, 기업이 저자가 됩니다.</p></details>
+<details><summary>책을 내면 어떻게 고객과 이어집니까?</summary><p>공개된 웹북과 저자 페이지가 검색과 AI 답변에서 발견될 기회를 넓히고, 독자가 저자의 전문성과 서비스를 살펴볼 수 있도록 연결합니다.</p></details>
+<details><summary>북깨비가 하는 일은 무엇입니까?</summary><p>세 가지입니다. 지식을 웹북으로 펴내고, 저자 페이지로 누가 썼는지 밝히고, 링크로 퍼뜨려 강의와 컨설팅으로 잇습니다.</p></details>
+<details><summary>문의는 어떻게 합니까?</summary><p>북깨비 카카오톡 채널로 문의해 주십시오. 절차와 비용을 안내합니다.</p></details></div>
 </div>
 </section>
-<section id="bookebi-blog"><div class="wrap"><p class="eyebrow">BOOKEBI JOURNAL</p><h2>좋은 책을 만드는 이야기</h2><p class="h2sub">기획에서 자료와 목차, 출판까지. 북깨비 블로그에서 차근차근 살펴보세요.</p><div class="three"><article class="card"><p class="card-label">책쓰기</p><h3><a href="/blog/before-writing-with-ai">AI 책쓰기, 집필 전에 먼저 정할 세 가지</a></h3><p>책의 목적, 한 명의 독자, 읽은 뒤의 변화를 정하면 AI에게 맡길 작업도 분명해집니다.</p><a href="/blog/before-writing-with-ai" style="display:inline-block;margin-top:16px;text-decoration:underline;color:#7a1e2e">글 읽기</a></article><article class="card"><p class="card-label">자료와 목차</p><h3><a href="/blog/sources-to-final-outline">좋은 목차는 자료에서 시작합니다</a></h3><p>자료 수집부터 첫 목차, 자료 연결 지도, 최종 목차와 장별 자료 묶음까지의 순서를 살펴봅니다.</p><a href="/blog/sources-to-final-outline" style="display:inline-block;margin-top:16px;text-decoration:underline;color:#7a1e2e">글 읽기</a></article><article class="card"><p class="card-label">출판 안내</p><h3><a href="/blog/webbook-and-epub">웹북과 EPUB, 어떤 차이가 있을까요?</a></h3><p>웹 주소로 읽는 책과 파일로 읽는 전자책의 차이, 공개 범위와 발행 전 확인할 내용을 정리했습니다.</p><a href="/blog/webbook-and-epub" style="display:inline-block;margin-top:16px;text-decoration:underline;color:#7a1e2e">글 읽기</a></article></div><p style="margin-top:24px"><a href="/blog" style="font-weight:700;text-decoration:underline">북깨비 블로그 전체 글</a></p></div></section>
-<section id="contact">
-<div class="wrap">
-<div class="contact-box">
-<h2>당신의 책을 AI가 읽게 하고 싶으십니까?</h2>
-<p>북깨비 카카오톡 채널로 문의해 주십시오. 절차와 비용을 안내합니다.</p>
-<a href="https://bookebi.kr/kakao">카카오톡 상담하기</a>
-</div>
-</div>
-</section>
+<section id="bookebi-blog"><div class="wrap"><h2>좋은 책을 만드는 이야기</h2><div class="three"><article class="card"><p class="card-label">책쓰기</p><h3><a href="/blog/before-writing-with-ai">AI 책쓰기, 집필 전에 먼저 정할 세 가지</a></h3><p>책의 목적, 한 명의 독자, 읽은 뒤의 변화를 정하면 AI에게 맡길 작업도 분명해집니다.</p></article><article class="card"><p class="card-label">자료와 목차</p><h3><a href="/blog/sources-to-final-outline">좋은 목차는 자료에서 시작합니다</a></h3><p>자료 수집부터 첫 목차, 자료 연결 지도, 최종 목차와 장별 자료 묶음까지의 순서를 살펴봅니다.</p></article><article class="card"><p class="card-label">출판 안내</p><h3><a href="/blog/webbook-and-epub">웹북과 EPUB, 어떤 차이가 있을까요?</a></h3><p>웹 주소로 읽는 책과 파일로 읽는 전자책의 차이, 공개 범위와 발행 전 확인할 내용을 정리했습니다.</p></article></div><p style="margin-top:24px"><a href="/blog" style="font-weight:700;text-decoration:underline">북깨비 블로그 전체 글</a></p></div></section>
+<section id="contact"><div class="wrap"><div class="contact-box"><div><h2>출판 상담</h2><p>절차와 비용을 안내합니다.</p></div><a href="https://bookebi.kr/kakao">카카오톡 상담하기</a></div></div></section>
 
-<section id="bookebi-channels" aria-labelledby="bookebi-channels-title" style="padding:32px 0"><div class="wrap"><h2 id="bookebi-channels-title">북깨비 공식 채널</h2><p>책 나와라 뚝딱. 북깨비 소식과 출판 안내를 공식 채널에서 만나세요. <a href="#free-points">채널 추가·신규 가입 무료 6,000P 혜택 보기</a></p><nav aria-label="북깨비 공식 채널" style="display:flex;flex-wrap:wrap;gap:12px 20px"><a href="https://bookebi.kr/" style="text-decoration:underline;font-size:16px">홈페이지</a><a href="https://bookebi.kr/kakao" style="text-decoration:underline;font-size:16px">카카오 상담</a><a href="https://www.youtube.com/@bookebi_kr" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-size:16px">YouTube</a><a href="https://www.instagram.com/bookebi_kr/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-size:16px">Instagram</a><a href="https://www.threads.com/@bookebi_kr" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-size:16px">Threads</a><a href="https://x.com/bookebi_kr" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-size:16px">X</a><a href="https://www.facebook.com/profile.php?id=61597263440836" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-size:16px">Facebook</a><a href="https://www.linkedin.com/showcase/bookebi/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-size:16px">LinkedIn</a></nav><p><a href="https://bookebi.kr/author">저자 서비스 안내</a> · </p></div></section>
+
 </main>
 <footer>
 <div class="wrap">
+<nav id="bookebi-channels" aria-label="북깨비 공식 채널"><a href="https://www.youtube.com/@bookebi_kr" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.instagram.com/bookebi_kr/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.threads.com/@bookebi_kr" target="_blank" rel="noopener noreferrer">Threads</a><a href="https://x.com/bookebi_kr" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.facebook.com/profile.php?id=61597263440836" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.linkedin.com/showcase/bookebi/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav>
 <nav aria-label="약관과 정책"><a href="/publishing">웹북 출판·계약서</a>
 <a href="/terms">이용약관</a>
 <a href="/privacy">개인정보처리방침</a>
